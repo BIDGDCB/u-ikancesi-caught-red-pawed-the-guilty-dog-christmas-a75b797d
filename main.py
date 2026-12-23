@@ -143,9 +143,15 @@ poly([(150, 96), (162, 128), (196, 128), (168, 148), (178, 182), (150, 160),
       (122, 182), (132, 148), (104, 128), (138, 128)], GOLD)
 circle(300, 880, 24, RED)          # fallen bauble
 circle(292, 872, 7, (255, 255, 255))
+# a chewed present under the tree, ribbon trailing toward the dog
+rrect(52, 872, 196, 968, 10, (84, 150, 170))
+rect(112, 872, 136, 968, GOLD)
+rect(52, 908, 196, 932, GOLD)
+curve((196, 920), (268, 896), (330, 934), 10, GOLD)
 
 # dining table with a cloth, right of the dog
 rect(0, 800, 1024, 1024, (122, 78, 50))
+ellipse(404, 962, 240, 40, (102, 64, 42))   # dog's shadow on the floor
 rrect(430, 742, 1004, 940, 26, (248, 240, 226))
 rect(430, 742, 1004, 786, RED)
 for x in range(470, 1000, 66):
@@ -224,5 +230,9 @@ circle(578, 400, 13, (255, 255, 255))
 # a strand of tinsel caught on the other ear
 for i in range(6):
     circle(232 + i * 4, 380 + i * 34, 11, GOLD if i % 2 else (200, 220, 235))
+# one guilty sweat drop, mid-gulp, sells the fake innocence
+poly([(606, 356), (630, 408), (582, 408)], (150, 200, 240))
+circle(606, 410, 24, (150, 200, 240))
+circle(598, 402, 7, (255, 255, 255))
 
 save()
